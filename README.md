@@ -50,6 +50,7 @@ Cloudflare Pages 可直接连接 GitHub 仓库并自动部署：
 - Build output directory：`dist`
 - Node.js version：`22`
 - Package manager：`pnpm 11.25.0`
+- Production URL：https://xuyao-portfolio-1ql.pages.dev/
 
 每次向 `main` 推送后，Cloudflare Pages 会自动执行构建并发布生产版本；其他分支可生成预览部署。
 
