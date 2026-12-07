@@ -41,6 +41,18 @@ git push
 
 推送后无需手动构建，GitHub Actions 会自动重新发布。
 
+## Cloudflare Pages
+
+Cloudflare Pages 可直接连接 GitHub 仓库并自动部署：
+
+- Production branch：`main`
+- Build command：`pnpm build`
+- Build output directory：`dist`
+- Node.js version：`22`
+- Package manager：`pnpm 11.25.0`
+
+每次向 `main` 推送后，Cloudflare Pages 会自动执行构建并发布生产版本；其他分支可生成预览部署。
+
 ## 内容结构
 
 1. 拾光序厅：个人信息、教育与联系方式
