@@ -20,13 +20,16 @@ pnpm preview
 
 ## GitHub Pages 部署
 
-项目使用相对资源路径，可部署在 `https://<用户名>.github.io/<仓库名>/` 这类子路径下。仓库已包含 `.github/workflows/deploy-pages.yml`，推送到 `main` 分支后会自动构建并发布 `dist`。
+项目使用相对资源路径，可部署在 GitHub Pages 项目子路径下。仓库已包含 `.github/workflows/deploy-pages.yml`，推送到 `main` 分支后会自动构建并发布 `dist`。
+
+- 线上地址：https://jiujiuxu058-glitch.github.io/portfolio/
+- 代码仓库：https://github.com/jiujiuxu058-glitch/portfolio
 
 首次启用：
 
 1. 在 GitHub 仓库的 **Settings → Pages** 中将 Source 设为 **GitHub Actions**。
 2. 推送到 `main`，等待 `Deploy portfolio to GitHub Pages` 工作流完成。
-3. 访问 `https://<用户名>.github.io/<仓库名>/`。
+3. 访问 `https://jiujiuxu058-glitch.github.io/portfolio/`。
 
 更新内容：
 
